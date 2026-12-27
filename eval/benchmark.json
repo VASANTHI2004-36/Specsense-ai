@@ -1,0 +1,98 @@
+[
+  {
+    "id": "q1",
+    "question": "What is the recommended operating supply voltage for the ESP32-WROOM-32?",
+    "expected_filename": "ESP32_DevKit_Summary.md",
+    "expected_page": 1,
+    "expected_terms": ["3.3", "3.0", "3.6"],
+    "should_refuse": false
+  },
+  {
+    "id": "q2",
+    "question": "Which ESP32 ADC channels can be used safely while Wi-Fi is active?",
+    "expected_filename": "ESP32_DevKit_Summary.md",
+    "expected_page": 2,
+    "expected_terms": ["ADC1", "GPIO32", "GPIO39"],
+    "should_refuse": false
+  },
+  {
+    "id": "q3",
+    "question": "Which ESP32 GPIO pins are input-only without internal pull-up resistors?",
+    "expected_filename": "ESP32_DevKit_Summary.md",
+    "expected_page": 2,
+    "expected_terms": ["GPIO34", "GPIO35", "GPIO36", "GPIO39"],
+    "should_refuse": false
+  },
+  {
+    "id": "q4",
+    "question": "How much current does the ESP32 consume in deep-sleep mode?",
+    "expected_filename": "ESP32_DevKit_Summary.md",
+    "expected_page": 2,
+    "expected_terms": ["10", "uA", "microamperes"],
+    "should_refuse": false
+  },
+  {
+    "id": "q5",
+    "question": "Which pin enters UART bootloader mode for flashing ESP32 firmware?",
+    "expected_filename": "ESP32_DevKit_Summary.md",
+    "expected_page": 3,
+    "expected_terms": ["GPIO0", "LOW"],
+    "should_refuse": false
+  },
+  {
+    "id": "q6",
+    "question": "How often can the DHT22 sensor be polled safely?",
+    "expected_filename": "DHT22_ACS712_Sensors_Guide.md",
+    "expected_page": 1,
+    "expected_terms": ["2 seconds", "0.5 Hz"],
+    "should_refuse": false
+  },
+  {
+    "id": "q7",
+    "question": "What pull-up resistor value is recommended for the DHT22 DATA line?",
+    "expected_filename": "DHT22_ACS712_Sensors_Guide.md",
+    "expected_page": 1,
+    "expected_terms": ["4.7", "10 kOhm"],
+    "should_refuse": false
+  },
+  {
+    "id": "q8",
+    "question": "What is the output logic voltage of the HC-SR501 PIR sensor when motion is detected?",
+    "expected_filename": "DHT22_ACS712_Sensors_Guide.md",
+    "expected_page": 2,
+    "expected_terms": ["3.3 V", "HIGH"],
+    "should_refuse": false
+  },
+  {
+    "id": "q9",
+    "question": "What is the sensitivity of the ACS712-05B current sensor?",
+    "expected_filename": "DHT22_ACS712_Sensors_Guide.md",
+    "expected_page": 3,
+    "expected_terms": ["185 mV/A", "5 A"],
+    "should_refuse": false
+  },
+  {
+    "id": "q10",
+    "question": "Why does the ACS712 need a voltage divider when connected to an ESP32 ADC pin?",
+    "expected_filename": "DHT22_ACS712_Sensors_Guide.md",
+    "expected_page": 3,
+    "expected_terms": ["4.5 V", "3.3 V", "voltage divider"],
+    "should_refuse": false
+  },
+  {
+    "id": "q11",
+    "question": "Who won the 2024 ICC T20 Cricket World Cup final?",
+    "expected_filename": null,
+    "expected_page": null,
+    "expected_terms": [],
+    "should_refuse": true
+  },
+  {
+    "id": "q12",
+    "question": "What is the standard recipe for cooking Hyderabadi chicken biryani?",
+    "expected_filename": null,
+    "expected_page": null,
+    "expected_terms": [],
+    "should_refuse": true
+  }
+]

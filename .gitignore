@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Node / Vite frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Runtime data & local uploads
+backend/data/
+*.db
+*.sqlite3
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

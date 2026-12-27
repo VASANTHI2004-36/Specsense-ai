@@ -1,0 +1,10 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+python-multipart>=0.0.9
+pypdf>=5.0.0
+
+# Optional upgrades (uncomment when deploying to production)
+# boto3>=1.35.0                  # For Amazon S3 storage backend
+# sentence-transformers>=3.0.0   # For dense semantic embeddings (all-MiniLM-L6-v2)
+# pymupdf>=1.24.0                # Faster PDF parsing alternative to pypdf
